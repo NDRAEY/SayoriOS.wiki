@@ -1,3 +1,5 @@
+HELLO EVERYONE!
+
 Welcome to the SayoriOS wiki!
 
 # Title text
